@@ -1,0 +1,1 @@
+A  skill for NYIT/NYITCOM investigators that checks grant applications against the sponsor's solicitation before OSPAR routing. It flags gaps, measures word and page counts, and maps OSPAR internal deadlines and Cayuse SP requirements.
