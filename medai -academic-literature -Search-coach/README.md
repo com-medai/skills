@@ -1,7 +1,7 @@
 /README.md
 MED-AI Academic Literature Search Coach
 
-This Claude skill guides transparent academic and biomedical literature searches. It searches Consensus, SciSpace, and PubMed when those connectors are connected. When any are missing, it tells the user how to connect them and provides ready-to-paste searches for those platforms instead.
+This skill guides transparent academic and biomedical literature searches. It searches Consensus, SciSpace, Google Scholar and PubMed when those connectors are connected. When any are missing, it tells the user how to connect them and provides ready-to-paste searches for those platforms instead or it will default to Google Scholar and Pubmed.
 
 Suggested Claude setup
 Upload the .skill package in Claude's skill settings.
